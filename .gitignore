@@ -16,3 +16,17 @@ compile_commands.json
 .cache
 .cursorrules
 CLAUDE.md
+# local python env
+.venv/
+
+# local build / logs
+build/
+*.log
+*.csv
+*.png
+*.svg
+results/
+memtraces/
+full_sweep*/
+__pycache__/
+*.pyc
